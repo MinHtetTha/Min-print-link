@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #e67e22; /* လိမ္မော်ရောင်နောက်ခံ */
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 450px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Profile ပိုင်း */
+.profile-img-placeholder {
+    width: 100px;
+    height: 100px;
+    background: #000; /* အနက်ရောင်စက်ဝိုင်း */
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    color: #e67e22;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #fff;
+    font-weight: bold;
+}
+
+p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+/* Link ခလုတ်များကို အဖြူရောင်ပြောင်းခြင်း */
+.links-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.link-card {
+    background-color: #ffffff; /* ခလုတ်နောက်ခံ အဖြူ */
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding: 12px 18px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: 0.2s;
+}
+
+.link-card:active {
+    transform: scale(0.98); /* နှိပ်လိုက်ရင် ချုံ့သွားသည့်ပုံစံ */
+}
+
+/* Icon များ */
+.link-card i:first-child {
+    font-size: 30px;
+    width: 40px;
+}
+
+.icon-telegram { color: #26A5E4; }
+.icon-viber { color: #7360f2; }
+.icon-messenger { color: #006aff; }
+.icon-instagram { color: #E4405F; }
+
+/* ခလုတ်ထဲက စာသား */
+.link-card span {
+    flex-grow: 1;
+    text-align: center;
+    color: #1a1a1a; /* စာသားအမည်းရောင် */
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.dot-menu {
+    color: #888;
+    font-size: 14px;
+}
